@@ -1,0 +1,99 @@
+.subject-section {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.subject-header {
+  color: white;
+  padding: 16px 20px;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.subject-title {
+  color: white;
+  text-decoration: none;
+}
+.subject-title:hover {
+  text-decoration: underline;
+}
+.subject-title h2 {
+  margin: 0;
+  color: white;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.progress-bar-container {
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: white;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.subject-content {
+  padding: 20px;
+  background-color: var(--bg-color);
+  min-height: 100px;
+}
+
+/* Shelf View */
+.subject-section.shelf {
+  position: relative;
+}
+.subject-section.shelf .subject-content {
+  background-color: transparent;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  align-items: flex-end;
+  min-height: 200px;
+}
+.shelf-base {
+  height: 20px;
+  background: linear-gradient(to bottom, #e1e8ed 0%, #cfd9e0 100%);
+  border-radius: 4px;
+  margin-top: -10px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
+}
+.dark .shelf-base {
+  background: linear-gradient(to bottom, #38404a 0%, #2a3139 100%);
+}
+
+/* Grid View */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  border: 1px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+/* List View */
+.list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+.empty-msg {
+  color: var(--text-color-secondary);
+  font-style: italic;
+}

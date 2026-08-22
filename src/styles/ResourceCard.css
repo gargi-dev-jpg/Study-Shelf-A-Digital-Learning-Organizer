@@ -1,0 +1,164 @@
+.resource-card {
+  background-color: var(--bg-color-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.resource-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.resource-card.read {
+  opacity: 0.85;
+}
+.resource-card.read .card-title {
+  text-decoration: line-through;
+  color: var(--text-color-secondary);
+}
+
+.card-header {
+  margin-bottom: 8px;
+}
+
+.subject-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.resource-type-icon {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.bookmark-btn {
+  padding: 4px;
+}
+.bookmark-btn:hover {
+  background-color: transparent;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.card-date {
+  font-size: 0.75rem;
+  color: var(--text-color-secondary);
+  margin-bottom: 12px;
+}
+
+.card-tags {
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tag {
+  font-size: 0.75rem;
+  background-color: var(--bg-color);
+  padding: 2px 8px;
+  border-radius: 12px;
+  color: var(--text-color-secondary);
+}
+
+.card-actions {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.read-icon {
+  color: var(--success-color);
+}
+.unread-icon {
+  color: var(--text-color-secondary);
+}
+
+.card-checklist {
+  background-color: var(--bg-color);
+  border-radius: var(--border-radius);
+  padding: 8px 12px;
+  font-size: 0.85rem;
+}
+.checklist-header {
+  cursor: pointer;
+  font-weight: 500;
+}
+.checklist-items {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.checklist-item {
+  cursor: pointer;
+}
+.completed-text {
+  text-decoration: line-through;
+  color: var(--text-color-secondary);
+}
+
+/* List variant */
+.resource-card.list {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+}
+.resource-card.list .card-header {
+  flex: 0 0 120px;
+  margin-bottom: 0;
+}
+.resource-card.list .card-title {
+  flex: 1;
+  margin-bottom: 0;
+}
+.resource-card.list .card-tags {
+  margin-bottom: 0;
+  flex: 1;
+}
+
+/* Shelf Item Variant */
+.resource-card.shelf-item {
+  width: 120px;
+  height: 160px;
+  padding: 12px;
+  justify-content: space-between;
+  border-radius: 4px 12px 12px 4px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  background: linear-gradient(to right, var(--bg-color-secondary) 95%, var(--border-color) 100%);
+  position: relative;
+}
+.resource-card.shelf-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background-color: var(--border-color);
+  border-radius: 4px 0 0 4px;
+}
+.shelf-item-title {
+  font-size: 0.85rem;
+  line-height: 1.2;
+  font-weight: 600;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.text-muted {
+  color: var(--text-color-secondary);
+}

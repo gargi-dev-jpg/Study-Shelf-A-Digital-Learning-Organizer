@@ -1,0 +1,60 @@
+.not-found-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 40px;
+}
+
+.not-found-illustration {
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.empty-shelf-icon {
+  position: relative;
+  color: #d8a05b; /* Wood-like color */
+}
+
+.map-pin-icon {
+  position: absolute;
+  left: -20px;
+  bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+.help-icon {
+  position: absolute;
+  right: -30px;
+  top: 20px;
+}
+
+.not-found-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  color: var(--text-color);
+}
+
+.not-found-page p {
+  font-size: 1.1rem;
+  color: var(--text-color-secondary);
+  margin-bottom: 8px;
+}
+
+.mt-6 {
+  margin-top: 24px;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-15px);
+  }
+  60% {
+    transform: translateY(-7px);
+  }
+}

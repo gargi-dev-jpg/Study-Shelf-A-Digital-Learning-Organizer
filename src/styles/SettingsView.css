@@ -1,0 +1,112 @@
+.settings-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-header {
+  margin-bottom: 32px;
+}
+.settings-header h1 {
+  font-size: 1.8rem;
+}
+
+.settings-container {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.settings-section {
+  background-color: var(--bg-color-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.settings-section h2 {
+  font-size: 1.2rem;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  margin: 0;
+}
+
+.settings-block {
+  padding: 20px;
+}
+
+.settings-label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.theme-options {
+  flex-wrap: wrap;
+}
+
+.theme-btn {
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  padding: 12px 16px;
+  border-radius: var(--border-radius);
+  color: var(--text-color);
+  font-weight: 500;
+}
+.theme-btn:hover {
+  border-color: var(--text-color-secondary);
+}
+.theme-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+.theme-btn.active svg {
+  color: white;
+}
+
+.data-actions-row {
+  flex-wrap: wrap;
+}
+.flex-1 {
+  flex: 1;
+  min-width: 200px;
+}
+
+.btn-secondary {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 12px 16px;
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  text-align: center;
+}
+.btn-secondary:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-danger-outline {
+  background-color: transparent;
+  color: var(--danger-color);
+  border: 1px solid var(--danger-color);
+  padding: 12px 16px;
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  text-align: center;
+}
+.btn-danger-outline:hover {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.settings-help-text {
+  font-size: 0.85rem;
+  color: var(--text-color-secondary);
+  text-align: center;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}

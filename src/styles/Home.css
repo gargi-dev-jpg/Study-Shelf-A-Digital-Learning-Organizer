@@ -1,0 +1,71 @@
+.home-dashboard {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  margin-bottom: 24px;
+}
+
+.view-toggle-group {
+  background-color: var(--bg-color-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 4px;
+  gap: 2px;
+}
+
+.view-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: var(--text-color-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.view-btn:hover {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+.view-btn.active {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Shelf layout wraps multiple subjects in a flex container if we want them side-by-side, 
+   but according to screenshot, they seem side-by-side on large screens */
+@media (min-width: 1024px) {
+  .dashboard-content.shelf-layout {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+  .dashboard-content.shelf-layout > * {
+    flex: 1 1 calc(33.333% - 32px);
+    min-width: 300px;
+  }
+}
+
+.empty-state {
+  padding: 48px;
+  text-align: center;
+  background-color: var(--bg-color-secondary);
+  border-radius: var(--border-radius);
+  border: 1px dashed var(--border-color);
+  color: var(--text-color-secondary);
+}
+
+@media (max-width: 600px) {
+  .hide-mobile {
+    display: none;
+  }
+  .view-btn {
+    padding: 8px;
+  }
+}

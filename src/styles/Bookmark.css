@@ -1,0 +1,13 @@
+.bookmark-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.bookmark-header {
+  margin-bottom: 24px;
+}
+
+.bookmark-header h1 {
+  font-size: 1.8rem;
+  color: var(--text-color);
+}
